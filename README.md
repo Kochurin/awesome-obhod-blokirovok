@@ -98,7 +98,7 @@ VPN на роутере работает для всех устройств до
 
 Если свой сервер не нужен
 
-- ⭐ [SkyrimVPN](https://github.com/Kochurin/SkyrimVPN) — бот в Telegram: VLESS/REALITY и Hysteria2, 50+ серверов в 16 странах, отдельные серверы для мобильного интернета с белыми списками. 3 дня бесплатно ([бот](https://t.me/SkyrimVPN_bot?start=awesome) · [сайт](https://skyrim.connecto.lol/?utm_source=awesome))
+- ⭐ [SkyrimVPN](https://github.com/Kochurin/SkyrimVPN) — бот в Telegram: VLESS/REALITY и Hysteria2, 50+ серверов в 20+ странах, отдельные серверы для мобильного интернета с белыми списками. 3 дня бесплатно ([бот](https://t.me/SkyrimVPN_bot?start=awesome) · [сайт](https://skyrim.connecto.click/?utm_source=awesome))
 
 ## Как добавить проект
 
